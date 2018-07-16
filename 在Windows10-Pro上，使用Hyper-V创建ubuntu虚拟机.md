@@ -3,4 +3,10 @@
 2. 创建虚拟机时： 
    generation 1 支持64bit 和32bit的guest operating system；
    generation 2 只支持 64bit的guest operating system, 且新创建的Ubuntu虚拟机要去掉“启动安全启动”选项，否则会遇到 UEFI configuration 的问题。
-3. 全屏时，屏幕无法全屏
+3. 全屏时，屏幕无法全屏:
+      https://www.jianshu.com/p/22cffcc4d5b9
+   sudo vim /etc/default/grub
+修改:
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash" 为 GRUB_CMDLINE_LINUX_DEFAULT="quiet splash video=hyperv_fb:1920x1080"
+刷新: sudo update-grub
+     sudo reboot
