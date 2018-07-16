@@ -1,4 +1,4 @@
-# 1. 使用Window 10 Pro 自身 Hyper-V 虚拟机。关于Hyper-V 的详细介绍见此网址：
+1. 使用Window 10 Pro 自身 Hyper-V 虚拟机。关于Hyper-V 的详细介绍见此网址：
     <br />https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/
 2. 创建虚拟机时： 
    <br />generation 1 支持64bit 和32bit的guest operating system；
